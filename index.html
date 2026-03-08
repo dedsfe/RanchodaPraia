@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rancho da Praia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Libre+Caslon+Condensed:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="floating-nav">
+      <div class="floating-nav__shell">
+        <a class="floating-nav__brand" href="#inicio">Rancho da Praia</a>
+        <nav class="floating-nav__links" aria-label="Navegação principal">
+          <a class="floating-nav__link" href="#escassez">Datas</a>
+          <a class="floating-nav__link" href="#paraiso">Paraíso</a>
+          <a class="floating-nav__link" href="#inspiracoes">Inspirações</a>
+          <a class="floating-nav__link" href="#localizacao">Mapa</a>
+        </nav>
+        <button class="floating-nav__cta" type="button" data-open-availability>
+          Ver disponibilidade
+        </button>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <section class="hero" id="inicio" aria-label="Apresentação Rancho da Praia">
+        <div class="hero__image" aria-hidden="true"></div>
+        <div class="hero__overlay" aria-hidden="true"></div>
+        <div class="hero__content">
+          <p class="hero__eyebrow">Visite o</p>
+          <h1 class="hero__title">
+            Rancho<br />
+            da Praia
+          </h1>
+        </div>
+      </section>
+
+      <section class="split-section" id="escassez" aria-label="Mensagem institucional">
+        <div class="split-section__copy">
+          <div class="split-section__counter" data-week-counter>
+            <p class="split-section__eyebrow">Disponibilidade anual</p>
+            <p class="split-section__metric">
+              <span class="split-section__metric-value" data-weeks-remaining>52</span>
+              <span class="split-section__metric-total">de 52</span>
+            </p>
+            <p class="split-section__text">
+              finais de semana ainda podem receber novas histórias.
+            </p>
+            <p class="split-section__support">
+              Cada semana que passa reduz a agenda. Verifique a disponibilidade.
+            </p>
+          </div>
+        </div>
+        <div class="split-section__media" aria-hidden="true"></div>
+      </section>
+
+      <section class="about-section" id="paraiso" aria-labelledby="about-title">
+        <div class="about-section__inner">
+          <h2 class="about-section__title" id="about-title">Sobre o Paraíso</h2>
+
+          <div class="about-section__body" data-story>
+            <button class="story-line" type="button">
+              <span class="story-word story-word--focus">Antes</span>
+              <span class="story-word">de</span>
+              <span class="story-word">ser</span>
+              <span class="story-word">palco</span>
+              <span class="story-word">de</span>
+              <span class="story-word">celebrações,</span>
+              <span class="story-word">o</span>
+              <span class="story-word story-word--focus">Rancho</span>
+              <span class="story-word">da</span>
+              <span class="story-word">Praia</span>
+              <span class="story-word">já</span>
+              <span class="story-word">foi</span>
+              <span class="story-word">um</span>
+              <span class="story-word">lar.</span>
+            </button>
+
+            <button class="story-line" type="button">
+              <span class="story-word story-word--focus">Agora,</span>
+              <span class="story-word">abre</span>
+              <span class="story-word">suas</span>
+              <span class="story-word">portas</span>
+              <span class="story-word">para</span>
+              <span class="story-word">receber</span>
+              <span class="story-word">novas</span>
+              <span class="story-word">histórias</span>
+              <span class="story-word">e</span>
+              <span class="story-word">novos</span>
+              <span class="story-word">capítulos</span>
+              <span class="story-word">que</span>
+              <span class="story-word">se</span>
+              <span class="story-word">iniciam</span>
+              <span class="story-word story-word--focus">aqui.</span>
+            </button>
+
+            <button class="story-line" type="button">
+              <span class="story-word">Esse</span>
+              <span class="story-word">lugar</span>
+              <span class="story-word">foi</span>
+              <span class="story-word story-word--focus">abençoado</span>
+              <span class="story-word">por</span>
+              <span class="story-word story-word--focus">Deus.</span>
+            </button>
+
+            <button class="story-line" type="button">
+              <span class="story-word">Para</span>
+              <span class="story-word">preservar</span>
+              <span class="story-word">essa</span>
+              <span class="story-word story-word--focus">essência</span>
+              <span class="story-word">rara,</span>
+              <span class="story-word">realizamos</span>
+              <span class="story-word">apenas</span>
+              <span class="story-word">52</span>
+              <span class="story-word story-word--focus">eventos</span>
+              <span class="story-word">por</span>
+              <span class="story-word">ano.</span>
+            </button>
+
+            <button class="story-line" type="button">
+              <span class="story-word">Cada</span>
+              <span class="story-word">data</span>
+              <span class="story-word">é</span>
+              <span class="story-word">acolhida</span>
+              <span class="story-word">com</span>
+              <span class="story-word story-word--focus">cuidado,</span>
+              <span class="story-word">garantindo</span>
+              <span class="story-word story-word--focus">exclusividade</span>
+              <span class="story-word">de</span>
+              <span class="story-word">alto</span>
+              <span class="story-word">nível.</span>
+            </button>
+
+            <button class="story-line" type="button">
+              <span class="story-word">Se</span>
+              <span class="story-word">sentir</span>
+              <span class="story-word">que</span>
+              <span class="story-word">este</span>
+              <span class="story-word">lugar</span>
+              <span class="story-word">foi</span>
+              <span class="story-word">reservado</span>
+              <span class="story-word">para</span>
+              <span class="story-word story-word--focus">você,</span>
+              <span class="story-word">solicite</span>
+              <span class="story-word">nossa</span>
+              <span class="story-word story-word--focus">Curadoria.</span>
+            </button>
+          </div>
+
+          <button class="about-section__cta" type="button" data-open-availability>
+            Quero viver essa história
+          </button>
+        </div>
+      </section>
+
+      <section class="feed-section" id="inspiracoes" aria-labelledby="feed-title">
+        <div class="feed-section__inner">
+          <div class="feed-section__header">
+            <p class="feed-section__eyebrow">Curadoria visual</p>
+            <h2 class="feed-section__title" id="feed-title">
+              Inspirações no Rancho
+            </h2>
+          </div>
+
+          <div class="inspiration-layout">
+            <a
+              class="inspiration-feature"
+              href="https://www.pinterest.com/pin/1126392556824187301/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <img
+                class="inspiration-feature__image"
+                src="./assets/pinterest-rancho-1.jpg"
+                width="1170"
+                height="1494"
+                loading="lazy"
+                decoding="async"
+                alt="Inspiração visual do Rancho no Pinterest."
+              />
+              <div class="inspiration-feature__body">
+                <p class="inspiration-feature__eyebrow">Coleção em destaque</p>
+                <p class="inspiration-feature__title">
+                  Referência visual para cerimônias, natureza e atmosfera do Rancho
+                </p>
+              </div>
+            </a>
+
+            <div class="inspiration-stack">
+              <a
+                class="inspiration-profile"
+                href="https://br.pinterest.com/ranchodapraia/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <img
+                  class="inspiration-profile__avatar"
+                  src="./assets/pinterest-rancho-2.png"
+                  width="256"
+                  height="256"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Perfil do Pinterest do Rancho da Praia."
+                />
+                <div class="inspiration-profile__body">
+                  <p class="inspiration-profile__label">Coleções do Rancho</p>
+                  <p class="inspiration-profile__name">Referências que traduzem a atmosfera do lugar</p>
+                  <p class="inspiration-profile__copy">
+                    Explore a seleção de imagens, cenas e composições que guiam a estética do Rancho.
+                  </p>
+                </div>
+              </a>
+
+              <a
+                class="inspiration-detail"
+                href="https://www.pinterest.com/pin/1126392556824187301/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <div class="inspiration-detail__media" aria-hidden="true">
+                  <img
+                    class="inspiration-detail__image"
+                    src="./assets/rancho-cerimonia-real.jpg"
+                    width="1600"
+                    height="1067"
+                    loading="lazy"
+                    decoding="async"
+                    alt=""
+                  />
+                </div>
+                <div class="inspiration-detail__body">
+                  <p class="inspiration-detail__label">Inspiração complementar</p>
+                  <p class="inspiration-detail__title">
+                    Cerimônias, enquadramentos e direção de cena
+                  </p>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="location-section" id="localizacao" aria-labelledby="location-title">
+        <div class="location-section__inner">
+          <div class="location-section__copy">
+            <p class="location-section__eyebrow">Onde o Rancho acontece</p>
+            <h2 class="location-section__title" id="location-title">
+              Chegar ao Rancho
+            </h2>
+            <p class="location-section__text">
+              Em Praia Grande, entre a mata e o mar.
+            </p>
+            <a
+              class="location-section__link"
+              href="https://maps.google.com/?q=Rancho%20da%20Praia"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Ver rota no mapa
+            </a>
+          </div>
+
+          <div class="location-map">
+            <iframe
+              class="location-map__frame"
+              title="Mapa do Rancho da Praia"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=Rancho%20da%20Praia&t=m&z=14&output=embed&iwloc=near"
+            ></iframe>
+            <div class="location-map__wash" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="availability-modal" data-availability-modal aria-hidden="true">
+      <div class="availability-modal__backdrop" data-close-availability></div>
+      <section
+        class="availability-modal__dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="availability-title"
+      >
+        <div class="availability-bento">
+          <article class="availability-card availability-card--copy">
+            <p class="availability-card__eyebrow">Disponibilidade</p>
+            <h2 class="availability-card__title" id="availability-title">
+              As próximas semanas já estão em disputa.
+            </h2>
+            <p class="availability-card__text">
+              O Rancho abre agenda apenas aos finais de semana. Quanto mais o ano avança,
+              menos datas permanecem possíveis.
+            </p>
+            <p class="availability-card__metric">
+              <span data-modal-weeks-remaining>52</span>
+              <span>de 52 semanas ainda analisáveis</span>
+            </p>
+          </article>
+
+          <article class="availability-card availability-card--image" aria-hidden="true">
+            <img
+              class="availability-card__image"
+              src="./assets/rancho-cerimonia-real.jpg"
+              width="1600"
+              height="1067"
+              loading="lazy"
+              decoding="async"
+              alt=""
+            />
+            <div class="availability-card__image-wash"></div>
+          </article>
+
+          <article class="availability-card availability-card--calendar">
+            <div class="availability-calendar__header">
+              <div>
+                <p class="availability-calendar__eyebrow">Agenda do Rancho</p>
+                <h3 class="availability-calendar__month" data-calendar-month>
+                  Março 2026
+                </h3>
+              </div>
+              <p class="availability-calendar__legend">
+                Selecione os finais de semana que fazem sentido para o seu evento.
+              </p>
+            </div>
+
+            <div class="availability-calendar__weekdays" aria-hidden="true">
+              <span>Dom</span>
+              <span>Seg</span>
+              <span>Ter</span>
+              <span>Qua</span>
+              <span>Qui</span>
+              <span>Sex</span>
+              <span>Sáb</span>
+            </div>
+
+            <div class="availability-calendar__grid" data-calendar-grid></div>
+            <p class="availability-calendar__selection" data-calendar-selection>
+              Nenhuma data selecionada.
+            </p>
+          </article>
+        </div>
+      </section>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
